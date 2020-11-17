@@ -1,9 +1,3 @@
-```sudo apt-get purge node -y```
-
-```sudo apt-get purge nodejs -y```
-
-```sudo apt-get purge npm -y```
-
 ```sudo apt-get install -y curl```
 
 ```curl -sL https://deb.nodesource.com/setup_14.x | sudo bash -```
