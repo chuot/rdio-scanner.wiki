@@ -1,6 +1,6 @@
 ```sudo apt-get install -y curl```
 
-```curl -sL https://deb.nodesource.com/setup_14.x | sudo bash -```
+```curl -sL https://deb.nodesource.com/setup_16.x | sudo bash -```
 
 ```sudo apt-get install -y ffmpeg build-essential git make nodejs sqlite3```
 
