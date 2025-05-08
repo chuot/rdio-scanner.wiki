@@ -23,7 +23,7 @@
   <li>For the <strong>URL</strong>, use one of the following:
     <ul>
       <li><code>http://127.0.0.1:3000</code> if on the same server</li>
-      <li><code>http://192.168.1.20:3000</code> if on LAN</li>
+      <li><code>http://ComputerIp:3000</code> if on LAN</li>
       <li><code>https://rdio.domain.com</code> if hosted remotely with a domain</li>
     </ul>
   </li>
