@@ -1,5 +1,5 @@
 <h1>🔁 Connecting Two Rdio-Scanner Instances</h1>
-<p>If you're running two separate <strong>Rdio-Scanner</strong> instances and want one to send audio (upstream) to another (downstream), follow the steps below.</p>
+<p>If you running multiple <strong>Rdio-Scanner</strong> instances and want one to send audio (upstream) to another (downstream), follow the steps below.</p>
 
 <hr/>
 
